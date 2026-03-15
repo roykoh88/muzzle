@@ -1,0 +1,20 @@
+# 환경 변수 (API 키 등)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 데이터/모델 대용량 파일 (GitHub 푸시 제한 방지)
+*.pt
+*.mp4
+muzzle_dataset/
+warnings_with_bbox/
